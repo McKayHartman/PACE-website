@@ -33,7 +33,7 @@
                 <a href="project.html">Project</a>
                 <a href="technologies.html">Technologies</a>
                 <a href="progress.html">Progress</a>
-                <a href="more.html">More</a>
+                <a href="documentation.html">Documentation</a>
                 <a href="https://naufsae.wordpress.com/">NAU FSAE Home</a>
             </div>
 
@@ -49,7 +49,7 @@
         <section class="page-intro">
 
             <div class="page-container">
-
+                <p></p>
                 <p class="section-label">PERFORMANCE AUTOMOTIVE COMPUTING</p>
 
                 <h2>Our Project</h2>
@@ -67,35 +67,6 @@
 
             <div class="page-container">
 
-                <!--the problem of the project-->
-                <div class="details">
-                    <p class="section-label">High-level requirements</p>
-                    <h2>Project Goals</h2>
-
-                    <p>By the end of this year, we have three main goals we want to achieve:
-
-                        <ul>
-                            <li>Implementation of custom CAN bus protocol library using ECU documentation.</li>
-                            <li>Deployment of a docker container on a Raspberry Pi to pull data from the ECU.</li>
-                            <li>Formulation of a tablet dashboard display installable to the vehicle using PyQT framework, pulling data from minicomputer at a latency of less than 20ms. Displays RPM, MPH, fuel, engine temperature, oil temp.</li>
-
-                        </ul>
-
-                    </p>
-
-                    <h2>Stretch Goals</h2>
-
-                    <p>Some stretch goals we hope to achieve for this project are as follows:
-
-                        <ul>
-                            <li>Build network software for telemetry systems to transmit and receive live sensor data for engineers in the pit.</li>
-                            <li>Write a C++ library for GPS processing and tracking, and transmit data to remote radio modules for lap analysis through custom lap analysis software.</li>
-                            <li>Safety system - Sensor polling module to emergency stop the engine if detected internal temperature can damage components.</li>
-
-                        </ul>
-
-                    </p>
-                </div>
 
                 <!--proposed solution-->
                 <div class="details">
@@ -157,6 +128,32 @@
                         <span>03</span>
                         <p>
                             Display important vehicle information through a real-time driver dashboard.
+                        </p>
+                    </div>
+
+                </div>
+                <h2>Strech Goals</h2>
+
+                <p class="requirements-intro">
+                    Some stretch goals we hope to achieve for this project are as follows:
+                </p>
+                <div class="requirements-list">
+                    <div class="requirement">
+                        <span>01</span>
+                        <p>
+                            Build network software for telemetry systems to transmit and receive live sensor data for engineers in the pit.
+                        </p>
+                    </div>
+                    <div class="requirement">
+                        <span>02</span>
+                        <p>
+                            Write a C++ library for GPS processing and tracking, and transmit data to remote radio modules for lap analysis through custom lap analysis software.
+                        </p>
+                    </div>
+                    <div class="requirement">
+                        <span>03</span>
+                        <p>
+                            Safety system - display warnings to pit lane and drivers about faulty sensors or adnormal readings.
                         </p>
                     </div>
 
